@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-trove
+============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-trove.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-trove.svg)
 
 <!-- Change things from this point on -->
-
-puppet-trove
-=============
 
 #### Table of Contents
 
